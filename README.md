@@ -1,158 +1,51 @@
 # Scanner TCP com Python Socket
 
-Scanner de portas TCP desenvolvido em Python utilizando apenas sockets nativos, com interface gráfica em Tkinter, multithreading, banner grabbing e geração de relatório em PDF.
+Scanner de portas TCP desenvolvido em Python, com interface gráfica Tkinter. O projeto reúne conceitos de redes, conexões TCP, concorrência e geração de relatórios.
 
----
+## Funcionalidades
 
-## 🚀 Funcionalidades
+- Varredura TCP por intervalo de portas
+- Interface gráfica com Tkinter
+- Execução concorrente para organizar as verificações
+- Identificação de portas abertas e serviços associados
+- Captura de banners quando disponível
+- Exportação de resultados em TXT e CSV
+- Geração de relatório em PDF
+- Configuração de timeout e visualização do tempo da execução
 
-✔ Scanner TCP usando `socket`  
-✔ Interface gráfica simples com Tkinter  
-✔ Varredura de range de portas  
-✔ Multithreading para maior velocidade  
-✔ Detecção de portas abertas/fechadas  
-✔ Identificação de serviço padrão da porta  
-✔ Banner grabbing  
-✔ Exportação TXT/CSV  
-✔ Geração de relatório PDF  
-✔ Timeout configurável  
-✔ Exibição do tempo total da varredura  
-
----
-
-## 🛠 Tecnologias Utilizadas
+## Tecnologias
 
 - Python 3
 - Socket
 - Tkinter
-- concurrent.futures
+- `concurrent.futures`
 - ReportLab
 
----
-
-## 📁 Estrutura do Projeto
-
-```bash
-scanner-portas/
-│
-├── port-scanner.py
-├── README.md
-└── requirements.txt
-```
-
----
-
-## ⚙ Instalação
+## Instalação
 
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/scanner-portas.git
+git clone https://github.com/Rafaaaaa777/Port-scanner-py.git
+cd Port-scanner-py
 ```
 
-Entre na pasta:
-
-```bash
-cd scanner-portas
-```
-
-Instale as dependências:
+Instale a dependência de geração de PDF:
 
 ```bash
 pip install reportlab
 ```
 
----
-
-## ▶ Execução
-
-Execute o programa:
+## Execução
 
 ```bash
 python port-scanner.py
 ```
 
----
+## Uso responsável
 
-## 🌐 Como Funciona
+Execute a ferramenta somente contra seu próprio equipamento, laboratórios locais ou sistemas para os quais você tenha autorização explícita. O endereço `127.0.0.1` é uma opção adequada para testes locais.
 
-O scanner realiza conexões TCP utilizando:
+## Objetivo acadêmico
 
-```python
-socket.connect_ex()
-```
-
-Durante a conexão ocorre o processo do TCP Three-Way Handshake:
-
-```text
-SYN → SYN/ACK → ACK
-```
-
-Se a conexão for aceita:
-- a porta é considerada aberta
-- o serviço é identificado
-- o banner pode ser capturado
-
----
-
-## 🖥 Interface
-
-O sistema possui:
-- Campo para IP alvo
-- Porta inicial
-- Porta final
-- Botão de varredura
-- Exportação TXT/CSV
-- Geração de PDF
-- Tabela em tempo real
-
----
-
-## 📄 Relatório PDF
-
-O programa gera automaticamente um relatório contendo:
-- IP escaneado
-- portas abertas
-- serviços identificados
-- banners capturados
-
----
-
-## 💡 Exemplo de Uso
-
-```text
-IP: 172.16.32.53
-Porta Inicial: 1
-Porta Final: 1000
-```
-
-Resultado esperado:
-
-```text
-22/tcp   ABERTA   ssh
-80/tcp   ABERTA   http
-3306/tcp ABERTA   mysql
-```
-
----
-
-## 🎯 Objetivo Acadêmico
-
-Projeto desenvolvido para fins educacionais em estudos de:
-- Redes de Computadores
-- Cybersecurity
-- Enumeração de Serviços
-- TCP/IP
-- Programação em Python
-
----
-
-## 👨‍💻 Autor
-
-Rafael Benjamin Aquino Silva
-
----
-
-## 📜 Licença
-
-Projeto para fins educacionais.
+Projeto desenvolvido para praticar Redes de Computadores, TCP/IP, sockets, enumeração de serviços e programação em Python.
